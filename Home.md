@@ -1,4 +1,4 @@
-# Welcome to the comproconotro wiki!
+# Bienvenido al wiki de ComproConOtro!
 ComproConOtro es una aplicación para organizar compras de productos al por mayor entre varias personas.
 
 ## ¿Para qué?
