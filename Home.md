@@ -9,3 +9,5 @@ Por la nececidad de ahorrar dinero en compras minoristas. De la cuestión de aho
 Son frecuentes las crisis laborales en estas regiones. La disponibilidad de tiempo a causa del desempleo dan la posibilidad de convertir el tiempo de no trabajo en algo productivo.
 ### Ausencia de productos en el mercado minorista
 Para quienes vivimos un tanto alejados de grandes urbes, donde la oferta de productos es variada, nos resulta complicado y a veces inalcanzable la posibilidad de consumir algunos productos.
+
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/zZr47R3LtNw" frameborder="0" allowfullscreen></iframe>`
