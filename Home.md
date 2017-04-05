@@ -10,4 +10,4 @@ Son frecuentes las crisis laborales en estas regiones. La disponibilidad de tiem
 ### Ausencia de productos en el mercado minorista
 Para quienes vivimos un tanto alejados de grandes urbes, donde la oferta de productos es variada, nos resulta complicado y a veces inalcanzable la posibilidad de consumir algunos productos.
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/zZr47R3LtNw" frameborder="0" allowfullscreen></iframe>`
+Puede ver este [fotoreportaje de Orgánicos Sí o Sí](https://youtu.be/zZr47R3LtNw) para entender un poco mejor hacia donde apunta esta propuesta.
