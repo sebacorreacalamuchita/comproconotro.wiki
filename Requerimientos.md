@@ -1,0 +1,3 @@
+Formar grupos de consumidores para lograr alcanzar la cantidad mínima de venta de un producto. En una misma instancia, el grupo puede hacer compras de varios productos a varios proveedores, esto para aprovechar el esfuerzo que significa reunirse a repartir lo comprado.
+En la situación particular de Organicos Si o Si, la compra se realiza
+Los grupos son formados por familias que generalmente son vecino próximos.
