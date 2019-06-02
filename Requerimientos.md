@@ -14,6 +14,7 @@ Cada instancia de compra dispone de un catálogo de productos disponibles.
 ### Sobre la ayuda para cerrar bultos
 Esta situación es la más complicada a resolver. Se me ocurre que podría usarse un campo de "flexibilidad" de la cantidad para que el sistema resuelva o elabore una propuesta que solucione el problema. Si la totalidad de los involucrados en la propuesta no la aceptan, deberán reunirse los participantes para resolver.
 
+### Otros
 En principio no pienso en una compra electrónica, pero me imagino que será solamente agregar un módulo.
 Puede que algún grupo destine dinero de cada comprador al coordinador para los gastos de ese trabajo.
 
