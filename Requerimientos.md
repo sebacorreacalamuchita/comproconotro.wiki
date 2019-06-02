@@ -1,3 +1,4 @@
+### Compras
 Formar grupos de consumidores para lograr alcanzar la cantidad mínima de venta de un producto. En una misma instancia, el grupo puede hacer compras de varios productos a varios proveedores, esto para aprovechar el esfuerzo que significa reunirse a repartir lo comprado.
 Cada instancia de compra dispone de un catálogo de productos disponibles. Cada proveedor debería poder incluir su lista de productos y la disponibilidad (al menos estimada) para la siguiente compra.
 Cada comprador arma su pedido de compra con los productos que necesita y las cantidades que desea sin importar si alcanza o no el mínimo para cada producto.
