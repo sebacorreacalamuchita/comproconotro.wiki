@@ -6,12 +6,11 @@
 * Vencido el plazo para armar el pedido, se pasa a una ronda de negociación para concretar la cantidad de bultos cerrados. Es común que para un producto, la suma de pedidos de los compradores no coincida con lo que trae un bulto cerrado. En ese caso se acuerdan nuevas cantidades entre los integrantes del grupo para lograr sumar la cantidad que trar el bulto cerrado.
 * Si hubiera proveedores, deben aceptar la propuesta de compra. Esta incluirá fecha, lista de productos y cantidades.
 ### Productos
-Cada instancia de compra dispone de un catálogo de productos disponibles.
-* Se incluye como característica la unidad que determina las cantidades para la unidad mínima de venta: kilos, litros, unidades.
 * Los productos pueden elejirse de los ofrecidos por un proveedor, o crearse especialmente para una compra (sin proveedores asociados). 
+* Se incluye como característica la unidad que determina las cantidades para la unidad mínima de venta: kilos, litros, unidades.
 * Podrían clasificarse los productos para agilizar la búsqueda dentro del productor.
 ### Proveedores
-* Cada proveedor debería poder incluir su lista de productos y la disponibilidad (al menos estimada) para la siguiente compra.
+* Cada proveedor debería poder incluir su lista de productos.
 ### Comprador
 * Cada comprador arma su pedido de compra con los productos y las cantidades que desea sin importar si alcanza o no el mínimo para cada producto. La cantidad puede ser fracción de la venta mínima del producto.
 ### Coordinador
