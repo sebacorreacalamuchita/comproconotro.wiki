@@ -11,11 +11,22 @@
 * Podrían clasificarse los productos para agilizar la búsqueda dentro del productor.
 ### Proveedores
 * Cada proveedor debería poder incluir su lista de productos.
+* Como vendedr istrado tiene que poder administrar un proveedor
+* Un usuario reor quiero poner a disposicion mis productos para vender
+* 
+* tipificar rubro de compra, por ejemplo 
+ * alimentacion
+ * construccion
+* definir tipo de unidad un palette de bolsas de 25 kg de harina integral
+* 
 ### Comprador
 * Cada comprador arma su pedido de compra con los productos y las cantidades que desea sin importar si alcanza o no el mínimo para cada producto. La cantidad puede ser fracción de la venta mínima del producto.
 ### Coordinador
 * Este coordinador podría tener facultades para modificar la cantidad pedida por un comprador si estuviera ausente en el momento del cierre de la negociación para lograr bustos cerrados. (Sería un moderador).
 * podrá importar una lista de compradores de alguna compra anterior en la que haya participado.
+* posibilidad de que el coordinador sea el primero que levanta la mano. 
+* Como usuario registrado inicio una nueva compra
+
 ### Sobre la ayuda para cerrar bultos
 Esta situación es la más complicada a resolver. Se me ocurre que podría usarse un campo de "flexibilidad" de la cantidad para que el sistema resuelva o elabore una propuesta que solucione el problema. Si la totalidad de los involucrados en la propuesta no la aceptan, deberán reunirse los participantes para resolver.
 ### Usuarios
@@ -28,3 +39,6 @@ Puede que algún grupo destine dinero de cada comprador al coordinador para los 
 
 En la situación particular de Organicos Si o Si, la compra se realiza
 Los grupos son formados por familias que generalmente son vecino próximos.
+
+* Como ROL quiero NECESITAD para o porque OBJECTIVO
+* Como comprador quiero comprar de manera comunitaria para acceder a compra mayorista o mejor calidad
